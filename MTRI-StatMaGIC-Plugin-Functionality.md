@@ -1,7 +1,5 @@
 Description of functions the plug-in will have.
 
-[[_TOC_]]
-
 # Project Set-Up
 
 ## Initiate CMA
