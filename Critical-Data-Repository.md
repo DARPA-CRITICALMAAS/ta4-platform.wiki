@@ -10,7 +10,7 @@ Our plans for data repository needs are...
 
 Our plans for data repository needs are... 
 
-The current data repository expectations primary consist of being able to have programmatic access to existing data repositories. Thus far in our stage of development we have not yet strategized creating a new data repository.
+The current data repository expectations primary consist of being able to have programmatic access to existing data repositories. Thus far in our stage of development we have not yet consolidated a plan for creating a new data repository.
 
 Planned repositories for data access:
 * ScienceBase
